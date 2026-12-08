@@ -24,8 +24,8 @@ export function App() {
 	return (
 		<div style={{ height: "100vh", display: "flex" , alignItems: "center", justifyContent: "center", backgroundColor:'lightgray' }}>
 			<iframe
-				// src="https://qa.testapp.soft-control.ru/app/"
-				src="http://localhost:3000/app/"
+				src="https://qa.testapp.soft-control.ru/app/"
+				// src="http://localhost:3000/app/"
 				title="Soft Control App"
 				style={{ width: '80%', height: '80%', border: 'none' }}
 				// Рекомендуемые атрибуты безопасности
