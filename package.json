@@ -27,6 +27,7 @@
     "react-hook-form": "^7.83.0",
     "react-hot-toast": "^2.6.0",
     "typescript-eslint": "^8.65.0",
+    "vite-plugin-mkcert": "^2.1.0",
     "zustand": "^5.0.14"
   },
   "devDependencies": {
@@ -38,6 +39,7 @@
     "@types/react-dom": "^19.2.3",
     "@typescript-eslint/eslint-plugin": "^8.65.0",
     "@typescript-eslint/parser": "^8.65.0",
+    "@vitejs/plugin-basic-ssl": "^2.3.0",
     "@vitejs/plugin-react": "^6.0.3",
     "autoprefixer": "^10.5.4",
     "eslint": "^10.8.0",

@@ -1,12 +1,14 @@
 import { defineConfig } from 'vitest/config';
 import react from '@vitejs/plugin-react'
 import * as path from "node:path";
+// import mkcert from 'vite-plugin-mkcert';
 
 export default defineConfig({
-  plugins: [react()],
   server: {
-    port: 3000
+    port: 3000,
+    // https: true,
   },
+  plugins: [react()],
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
